@@ -1,0 +1,44 @@
+{
+  "added": [
+    {
+      "Security Name": "TRANSCANADA PIPELINE USA Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "893975AA0",
+      "Shares / Quantity": "6,000,000",
+      "Market Value": "$6,000,499.98",
+      "Weighting": "0.32%"
+    },
+    {
+      "Security Name": "TRANSCANADA PIPELINE USA Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "893975AC6",
+      "Shares / Quantity": "4,000,000",
+      "Market Value": "$4,000,333.32",
+      "Weighting": "0.21%"
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -9702419.0
+    },
+    {
+      "key": "225313AR6",
+      "name": "CREDIT AGRICOLE SA Variable rate",
+      "cusip": "225313AR6",
+      "identifier": "",
+      "shares_delta": -1000000.0
+    },
+    {
+      "key": "05946KAW1",
+      "name": "BANCO BILBAO VIZCAYA ARG Variable rate",
+      "cusip": "05946KAW1",
+      "identifier": "",
+      "shares_delta": 1000000.0
+    }
+  ]
+}

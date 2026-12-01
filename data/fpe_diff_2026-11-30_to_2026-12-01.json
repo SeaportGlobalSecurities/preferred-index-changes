@@ -1,0 +1,114 @@
+{
+  "added": [
+    {
+      "Security Name": "TRANSCANADA PIPELINE USA Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "893975AA0",
+      "Shares / Quantity": "18,200,000",
+      "Market Value": "$18,201,516.61",
+      "Weighting": "0.32%"
+    },
+    {
+      "Security Name": "TRANSCANADA PIPELINE USA Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "893975AC6",
+      "Shares / Quantity": "12,100,000",
+      "Market Value": "$12,101,008.29",
+      "Weighting": "0.21%"
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -25724880.0
+    },
+    {
+      "key": "225313AR6",
+      "name": "CREDIT AGRICOLE SA Variable rate",
+      "cusip": "225313AR6",
+      "identifier": "",
+      "shares_delta": -3000000.0
+    },
+    {
+      "key": "05946KAW1",
+      "name": "BANCO BILBAO VIZCAYA ARG Variable rate",
+      "cusip": "05946KAW1",
+      "identifier": "",
+      "shares_delta": 3000000.0
+    },
+    {
+      "key": "12542R506",
+      "name": "CHS Inc., Series 2, 7.100%, Variable Rate",
+      "cusip": "12542R506",
+      "identifier": "CHSCN",
+      "shares_delta": 18978.0
+    },
+    {
+      "key": "025676859",
+      "name": "American National Group Inc., Series D, 7.375%",
+      "cusip": "025676859",
+      "identifier": "ANG.D",
+      "shares_delta": 17464.0
+    },
+    {
+      "key": "12542R704",
+      "name": "CHS Inc., Series 3, 6.750%, Variable Rate",
+      "cusip": "12542R704",
+      "identifier": "CHSCM",
+      "shares_delta": 16994.0
+    },
+    {
+      "key": "04686J838",
+      "name": "Athene Holding Ltd., 7.250% Variable Rate, Due 03/30/2064",
+      "cusip": "04686J838",
+      "identifier": "ATHS",
+      "shares_delta": 13691.0
+    },
+    {
+      "key": "61763E207",
+      "name": "Morgan Stanley, Series F, 6.875%, Variable Rate",
+      "cusip": "61763E207",
+      "identifier": "MS.F",
+      "shares_delta": 13254.0
+    },
+    {
+      "key": "61762V606",
+      "name": "Morgan Stanley, Series K, 5.850%",
+      "cusip": "61762V606",
+      "identifier": "MS.K",
+      "shares_delta": 8401.0
+    },
+    {
+      "key": "008252827",
+      "name": "Affiliated Managers Group, Inc., 6.75%, Due 03/30/2064",
+      "cusip": "008252827",
+      "identifier": "MGRE",
+      "shares_delta": 4778.0
+    },
+    {
+      "key": "30190A203",
+      "name": "F&G Annuities & Life, Inc., 7.950%, Due 12/15/2053",
+      "cusip": "30190A203",
+      "identifier": "FGN",
+      "shares_delta": 3346.0
+    },
+    {
+      "key": "035710821",
+      "name": "Annaly Capital Management, Inc., Series J, 8.875%",
+      "cusip": "035710821",
+      "identifier": "NLY.J",
+      "shares_delta": -3259.0
+    },
+    {
+      "key": "29359U109",
+      "name": "Enstar Group Limited, Series D, 7.000%, Variable Rate",
+      "cusip": "29359U109",
+      "identifier": "ESGRF",
+      "shares_delta": 464.0
+    }
+  ]
+}
