@@ -1,0 +1,83 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 16148234.0
+    },
+    {
+      "key": "46138E511",
+      "name": "Invesco Preferred ETF",
+      "cusip": "46138E511",
+      "identifier": "PGX",
+      "shares_delta": -305457.0
+    },
+    {
+      "key": "06053U601",
+      "name": "Bank of America Corporation, Series KK, 5.375%",
+      "cusip": "06053U601",
+      "identifier": "BAC.M",
+      "shares_delta": -159685.0
+    },
+    {
+      "key": "94988U151",
+      "name": "Wells Fargo & Company, Series Z, 4.75%",
+      "cusip": "94988U151",
+      "identifier": "WFC.Z",
+      "shares_delta": -107263.0
+    },
+    {
+      "key": "06055H400",
+      "name": "Bank of America Corporation, Series NN, 4.375%",
+      "cusip": "06055H400",
+      "identifier": "BAC.O",
+      "shares_delta": -36679.0
+    },
+    {
+      "key": "48128B549",
+      "name": "JPMorgan Chase & Co., Series LL, 4.625%",
+      "cusip": "48128B549",
+      "identifier": "JPM.L",
+      "shares_delta": -27521.0
+    },
+    {
+      "key": "035710821",
+      "name": "Annaly Capital Management, Inc., Series J, 8.875%",
+      "cusip": "035710821",
+      "identifier": "NLY.J",
+      "shares_delta": -23780.0
+    },
+    {
+      "key": "48128B580",
+      "name": "JPMorgan Chase & Co., Series JJ, 4.550%",
+      "cusip": "48128B580",
+      "identifier": "JPM.K",
+      "shares_delta": -13767.0
+    },
+    {
+      "key": "12542R704",
+      "name": "CHS Inc., Series 3, 6.750%, Variable Rate",
+      "cusip": "12542R704",
+      "identifier": "CHSCM",
+      "shares_delta": 8708.0
+    },
+    {
+      "key": "12542R506",
+      "name": "CHS Inc., Series 2, 7.100%, Variable Rate",
+      "cusip": "12542R506",
+      "identifier": "CHSCN",
+      "shares_delta": 4677.0
+    },
+    {
+      "key": "48253M104",
+      "name": "KKR Group Finance Co. IX LLC, 4.625%, Due 04/01/2061",
+      "cusip": "48253M104",
+      "identifier": "KKRS",
+      "shares_delta": -1955.0
+    }
+  ]
+}
