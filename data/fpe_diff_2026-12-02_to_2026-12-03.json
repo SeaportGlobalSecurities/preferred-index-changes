@@ -1,0 +1,22 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "Invesco Preferred ETF",
+      "Identifier": "PGX",
+      "CUSIP": "46138E511",
+      "Shares / Quantity": "203,639",
+      "Market Value": "$2,005,844.15",
+      "Weighting": "0.04%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 228690.0
+    }
+  ]
+}
