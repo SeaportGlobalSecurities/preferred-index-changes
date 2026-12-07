@@ -1,0 +1,22 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "ALTAGAS LTD Variable rate, due 10/15/2054",
+      "Identifier": "",
+      "CUSIP": "021361AD2",
+      "Shares / Quantity": "5,800,000",
+      "Market Value": "$5,802,311.30",
+      "Weighting": "0.31%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 5821750.0
+    }
+  ]
+}
