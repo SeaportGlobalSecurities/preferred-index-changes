@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "65339KDB3",
+      "name": "NEXTERA ENERGY CAPITAL Variable rate, due 06/15/2054",
+      "cusip": "65339KDB3",
+      "identifier": "",
+      "shares_delta": -6000000.0
+    },
+    {
+      "key": "48128BAQ4",
+      "name": "JPMORGAN CHASE & CO Variable rate",
+      "cusip": "48128BAQ4",
+      "identifier": "",
+      "shares_delta": -4000000.0
+    },
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -641578.0
+    }
+  ]
+}
