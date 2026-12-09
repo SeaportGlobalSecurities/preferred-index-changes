@@ -1,0 +1,58 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "SYSCO HOLD/SYSC CORP Variable rate, due 10/06/2056",
+      "Identifier": "",
+      "CUSIP": "87183XAH6",
+      "Shares / Quantity": "6,200,000",
+      "Market Value": "$6,297,774.00",
+      "Weighting": "0.11%"
+    },
+    {
+      "Security Name": "HSBC HOLDINGS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "404280DT3",
+      "Shares / Quantity": "2,200,000",
+      "Market Value": "$2,251,979.40",
+      "Weighting": "0.04%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "29882DAB9",
+      "name": "EUSHI FINANCE INC Variable rate, due 12/15/2054",
+      "cusip": "29882DAB9",
+      "identifier": "",
+      "shares_delta": -11780000.0
+    },
+    {
+      "key": "89116C4H7",
+      "name": "TORONTO-DOMINION BANK Variable rate, due 10/31/2085",
+      "cusip": "89116C4H7",
+      "identifier": "",
+      "shares_delta": -10000000.0
+    },
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 318654.0
+    },
+    {
+      "key": "035710821",
+      "name": "Annaly Capital Management, Inc., Series J, 8.875%",
+      "cusip": "035710821",
+      "identifier": "NLY.J",
+      "shares_delta": -7182.0
+    },
+    {
+      "key": "29359U109",
+      "name": "Enstar Group Limited, Series D, 7.000%, Variable Rate",
+      "cusip": "29359U109",
+      "identifier": "ESGRF",
+      "shares_delta": 712.0
+    }
+  ]
+}
