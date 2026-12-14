@@ -1,0 +1,43 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "ARES FINANCE CO Variable rate, due 06/30/2051",
+      "Identifier": "",
+      "CUSIP": "04018VAA1",
+      "Shares / Quantity": "40,400,000",
+      "Market Value": "$40,538,083.16",
+      "Weighting": "0.73%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -22549680.0
+    },
+    {
+      "key": "404280EJ4",
+      "name": "HSBC HOLDINGS PLC Variable rate",
+      "cusip": "404280EJ4",
+      "identifier": "",
+      "shares_delta": -2800000.0
+    },
+    {
+      "key": "035710821",
+      "name": "Annaly Capital Management, Inc., Series J, 8.875%",
+      "cusip": "035710821",
+      "identifier": "NLY.J",
+      "shares_delta": -9450.0
+    },
+    {
+      "key": "04686J838",
+      "name": "Athene Holding Ltd., 7.250% Variable Rate, Due 03/30/2064",
+      "cusip": "04686J838",
+      "identifier": "ATHS",
+      "shares_delta": 528.0
+    }
+  ]
+}
