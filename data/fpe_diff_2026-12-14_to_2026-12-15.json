@@ -1,0 +1,29 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "The Southern Company, Series C, 4.200%, Due 10/15/2060",
+      "Identifier": "SOJE",
+      "CUSIP": "842587883",
+      "Shares / Quantity": "79,508",
+      "Market Value": "$1,202,956.04",
+      "Weighting": "0.02%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -5846776.0
+    },
+    {
+      "key": "04686J838",
+      "name": "Athene Holding Ltd., 7.250% Variable Rate, Due 03/30/2064",
+      "cusip": "04686J838",
+      "identifier": "ATHS",
+      "shares_delta": 10048.0
+    }
+  ]
+}
