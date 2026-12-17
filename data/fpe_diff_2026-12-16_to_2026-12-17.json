@@ -1,0 +1,20 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "65473PAT2",
+      "name": "NISOURCE INC Variable rate, due 03/31/2055",
+      "cusip": "65473PAT2",
+      "identifier": "",
+      "shares_delta": -6789000.0
+    },
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 5213827.0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "NISOURCE INC Variable rate, due 03/31/2055",
+      "Identifier": "",
+      "CUSIP": "65473PAT2",
+      "Shares / Quantity": "6,047,000",
+      "Market Value": "$5,791,792.41",
+      "Weighting": "0.31%"
+    },
+    {
+      "Security Name": "ENTERGY CORP Variable rate, due 12/01/2054",
+      "Identifier": "",
+      "CUSIP": "29364GAQ6",
+      "Shares / Quantity": "3,110,000",
+      "Market Value": "$3,124,203.37",
+      "Weighting": "0.17%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -12587919.0
+    },
+    {
+      "key": "38141GA38",
+      "name": "GOLDMAN SACHS GROUP INC Variable rate",
+      "cusip": "38141GA38",
+      "identifier": "",
+      "shares_delta": -2984000.0
+    }
+  ]
+}
