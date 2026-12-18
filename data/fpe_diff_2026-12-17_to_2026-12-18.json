@@ -1,0 +1,29 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "NISOURCE INC Variable rate, due 03/31/2055",
+      "Identifier": "",
+      "CUSIP": "65473PAT2",
+      "Shares / Quantity": "7,181,000",
+      "Market Value": "$6,881,083.38",
+      "Weighting": "0.13%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 7918532.0
+    },
+    {
+      "key": "48251W609",
+      "name": "KKR & Co. Inc., Series T, 6.875%, Due 06/01/2065",
+      "cusip": "48251W609",
+      "identifier": "KKRT",
+      "shares_delta": 6942.0
+    }
+  ]
+}
