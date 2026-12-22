@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 4293215.0
+    },
+    {
+      "key": "92343VJM7",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2057",
+      "cusip": "92343VJM7",
+      "identifier": "",
+      "shares_delta": -3012000.0
+    },
+    {
+      "key": "92343VJL9",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2059",
+      "cusip": "92343VJL9",
+      "identifier": "",
+      "shares_delta": -1222000.0
+    }
+  ]
+}

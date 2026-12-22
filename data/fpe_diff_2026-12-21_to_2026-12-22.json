@@ -1,0 +1,34 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "92343VJM7",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2057",
+      "cusip": "92343VJM7",
+      "identifier": "",
+      "shares_delta": -9015000.0
+    },
+    {
+      "key": "92343VJL9",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2059",
+      "cusip": "92343VJL9",
+      "identifier": "",
+      "shares_delta": -3660000.0
+    },
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 2722235.0
+    },
+    {
+      "key": "404280FA2",
+      "name": "HSBC HOLDINGS PLC Variable rate",
+      "cusip": "404280FA2",
+      "identifier": "",
+      "shares_delta": -600000.0
+    }
+  ]
+}
