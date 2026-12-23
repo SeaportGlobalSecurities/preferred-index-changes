@@ -1,0 +1,106 @@
+{
+  "added": [
+    {
+      "Security Name": "The Goldman Sachs Group, Inc., Series D, 4.000% Floating Rate",
+      "Identifier": "GS.D",
+      "CUSIP": "38144G804",
+      "Shares / Quantity": "40,406",
+      "Market Value": "$698,619.74",
+      "Weighting": "0.01%"
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -14022640.0
+    },
+    {
+      "key": "92343VJM7",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2057",
+      "cusip": "92343VJM7",
+      "identifier": "",
+      "shares_delta": -7200000.0
+    },
+    {
+      "key": "902973BF2",
+      "name": "US BANCORP Variable rate",
+      "cusip": "902973BF2",
+      "identifier": "",
+      "shares_delta": 6000000.0
+    },
+    {
+      "key": "06055HAN3",
+      "name": "BANK OF AMERICA CORP Variable rate",
+      "cusip": "06055HAN3",
+      "identifier": "",
+      "shares_delta": -6000000.0
+    },
+    {
+      "key": "61762V853",
+      "name": "Morgan Stanley, Series P, 6.500%",
+      "cusip": "61762V853",
+      "identifier": "MS.P",
+      "shares_delta": 23590.0
+    },
+    {
+      "key": "060505195",
+      "name": "Bank of America Corporation, Series HH, 5.875%",
+      "cusip": "060505195",
+      "identifier": "BAC.K",
+      "shares_delta": 23322.0
+    },
+    {
+      "key": "04686J507",
+      "name": "Athene Holding Ltd., Series E, 7.750% Variable Rate",
+      "cusip": "04686J507",
+      "identifier": "ATH.E",
+      "shares_delta": -19072.0
+    },
+    {
+      "key": "125896845",
+      "name": "CMS Energy Corp., 5.875%, Due 03/01/2079",
+      "cusip": "125896845",
+      "identifier": "CMSD",
+      "shares_delta": 10910.0
+    },
+    {
+      "key": "04686J861",
+      "name": "Athene Holding Ltd., Series A, 6.35% Variable Rate",
+      "cusip": "04686J861",
+      "identifier": "ATH.A",
+      "shares_delta": 8256.0
+    },
+    {
+      "key": "04686J838",
+      "name": "Athene Holding Ltd., 7.250% Variable Rate, Due 03/30/2064",
+      "cusip": "04686J838",
+      "identifier": "ATHS",
+      "shares_delta": 7728.0
+    },
+    {
+      "key": "03769M205",
+      "name": "Apollo Global Management, Inc., 7.625%, Variable Rate, Due 09/15/2053",
+      "cusip": "03769M205",
+      "identifier": "APOS",
+      "shares_delta": 5274.0
+    },
+    {
+      "key": "29359U109",
+      "name": "Enstar Group Limited, Series D, 7.000%, Variable Rate",
+      "cusip": "29359U109",
+      "identifier": "ESGRF",
+      "shares_delta": 993.0
+    },
+    {
+      "key": "233331792",
+      "name": "DTE Energy Company, Series H, 6.25%, Due 10/01/2085",
+      "cusip": "233331792",
+      "identifier": "DTK",
+      "shares_delta": 453.0
+    }
+  ]
+}
