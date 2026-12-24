@@ -1,0 +1,79 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "SWEDBANK AB Variable rate",
+      "Identifier": "",
+      "CUSIP": "W94240RW5",
+      "Shares / Quantity": "4,800,000",
+      "Market Value": "$4,900,334.40",
+      "Weighting": "0.09%"
+    },
+    {
+      "Security Name": "CENTERPOINT ENERGY INC Variable rate, due 02/15/2055",
+      "Identifier": "",
+      "CUSIP": "15189TBJ5",
+      "Shares / Quantity": "1,400,000",
+      "Market Value": "$1,399,326.46",
+      "Weighting": "0.03%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 11000116.0
+    },
+    {
+      "key": "06368LQ58",
+      "name": "BANK OF MONTREAL Variable rate, due 05/26/2084",
+      "cusip": "06368LQ58",
+      "identifier": "",
+      "shares_delta": -10000000.0
+    },
+    {
+      "key": "654579AP6",
+      "name": "NIPPON LIFE INSURANCE Variable rate, due 04/30/2055",
+      "cusip": "654579AP6",
+      "identifier": "",
+      "shares_delta": -10000000.0
+    },
+    {
+      "key": "53944YAV5",
+      "name": "LLOYDS BANKING GROUP PLC Variable rate",
+      "cusip": "53944YAV5",
+      "identifier": "",
+      "shares_delta": -6000000.0
+    },
+    {
+      "key": "025537BA8",
+      "name": "AMERICAN ELECTRIC POWER 6.95%, due 12/15/2054",
+      "cusip": "025537BA8",
+      "identifier": "",
+      "shares_delta": -4636000.0
+    },
+    {
+      "key": "65339KDB3",
+      "name": "NEXTERA ENERGY CAPITAL Variable rate, due 06/15/2054",
+      "cusip": "65339KDB3",
+      "identifier": "",
+      "shares_delta": -3000000.0
+    },
+    {
+      "key": "30040WBD9",
+      "name": "EVERSOURCE ENERGY Variable rate, due 08/15/2056",
+      "cusip": "30040WBD9",
+      "identifier": "",
+      "shares_delta": -1457000.0
+    },
+    {
+      "key": "92343VJM7",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2057",
+      "cusip": "92343VJM7",
+      "identifier": "",
+      "shares_delta": -600000.0
+    }
+  ]
+}
