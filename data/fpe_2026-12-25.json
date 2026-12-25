@@ -1,0 +1,2024 @@
+{
+  "as_of": "12/24/2026",
+  "as_of_date": "2026-12-24",
+  "fetch_date": "2026-12-25",
+  "ticker": "FPE",
+  "holdings": [
+    {
+      "Security Name": "BANK OF AMERICA CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "06055HAH6",
+      "Shares / Quantity": "155,649,000",
+      "Market Value": "$154,541,604.06",
+      "Weighting": "2.86%"
+    },
+    {
+      "Security Name": "BARCLAYS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "06738EBX2",
+      "Shares / Quantity": "100,000,000",
+      "Market Value": "$102,356,000.00",
+      "Weighting": "1.89%"
+    },
+    {
+      "Security Name": "Wells Fargo & Company, Series L, 7.500%",
+      "Identifier": "WFC.L",
+      "CUSIP": "949746804",
+      "Shares / Quantity": "78,559",
+      "Market Value": "$80,522,975.00",
+      "Weighting": "1.49%"
+    },
+    {
+      "Security Name": "CITIGROUP INC Series HH, Variable rate",
+      "Identifier": "",
+      "CUSIP": "172967QJ3",
+      "Shares / Quantity": "81,035,000",
+      "Market Value": "$78,309,103.34",
+      "Weighting": "1.45%"
+    },
+    {
+      "Security Name": "BNP PARIBAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "05602XQS0",
+      "Shares / Quantity": "80,000,000",
+      "Market Value": "$74,019,544.00",
+      "Weighting": "1.37%"
+    },
+    {
+      "Security Name": "NextEra Energy Capital Holdings, Inc., Series U, 6.500%, Due 06/01/2085",
+      "Identifier": "NEE.U",
+      "CUSIP": "65339K837",
+      "Shares / Quantity": "3,458,645",
+      "Market Value": "$73,254,101.10",
+      "Weighting": "1.36%"
+    },
+    {
+      "Security Name": "CREDIT AGRICOLE SA Variable rate",
+      "Identifier": "",
+      "CUSIP": "225313AT2",
+      "Shares / Quantity": "75,172,000",
+      "Market Value": "$71,251,923.04",
+      "Weighting": "1.32%"
+    },
+    {
+      "Security Name": "JPMORGAN CHASE & CO Variable rate",
+      "Identifier": "",
+      "CUSIP": "48128BAQ4",
+      "Shares / Quantity": "69,350,000",
+      "Market Value": "$69,673,309.01",
+      "Weighting": "1.29%"
+    },
+    {
+      "Security Name": "Xcel Energy Inc., 6.250%, Due 10/15/2085",
+      "Identifier": "XELLL",
+      "CUSIP": "98389B878",
+      "Shares / Quantity": "3,297,464",
+      "Market Value": "$66,641,747.44",
+      "Weighting": "1.23%"
+    },
+    {
+      "Security Name": "CHARLES SCHWAB CORP Series H, Variable rate",
+      "Identifier": "",
+      "CUSIP": "808513BJ3",
+      "Shares / Quantity": "73,169,000",
+      "Market Value": "$65,742,905.51",
+      "Weighting": "1.22%"
+    },
+    {
+      "Security Name": "GOLDMAN SACHS GROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "38141GA79",
+      "Shares / Quantity": "63,323,000",
+      "Market Value": "$64,003,025.71",
+      "Weighting": "1.18%"
+    },
+    {
+      "Security Name": "Enstar Group Limited, Series D, 7.000%, Variable Rate",
+      "Identifier": "ESGRF",
+      "CUSIP": "29359U109",
+      "Shares / Quantity": "2,752,913",
+      "Market Value": "$59,875,857.75",
+      "Weighting": "1.11%"
+    },
+    {
+      "Security Name": "Corebridge Financial, Inc., 6.375%, Due 12/15/2064",
+      "Identifier": "CRBD",
+      "CUSIP": "21871X208",
+      "Shares / Quantity": "3,014,258",
+      "Market Value": "$58,506,747.78",
+      "Weighting": "1.08%"
+    },
+    {
+      "Security Name": "Aegon Funding Company LLC, 5.100%, Due 12/15/2049",
+      "Identifier": "AEFC",
+      "CUSIP": "00775V104",
+      "Shares / Quantity": "3,213,491",
+      "Market Value": "$57,232,274.71",
+      "Weighting": "1.06%"
+    },
+    {
+      "Security Name": "BANCO SANTANDER SA Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971KAQ2",
+      "Shares / Quantity": "50,600,000",
+      "Market Value": "$57,163,123.60",
+      "Weighting": "1.06%"
+    },
+    {
+      "Security Name": "ING GROEP NV Variable rate",
+      "Identifier": "",
+      "CUSIP": "456837BT9",
+      "Shares / Quantity": "58,107,000",
+      "Market Value": "$56,964,198.01",
+      "Weighting": "1.05%"
+    },
+    {
+      "Security Name": "T-Mobile USA Inc., 5.50%, Due 03/01/2070",
+      "Identifier": "TMUSZ",
+      "CUSIP": "87264A204",
+      "Shares / Quantity": "3,126,667",
+      "Market Value": "$55,685,939.27",
+      "Weighting": "1.03%"
+    },
+    {
+      "Security Name": "DTE Energy Company, Series H, 6.25%, Due 10/01/2085",
+      "Identifier": "DTK",
+      "CUSIP": "233331792",
+      "Shares / Quantity": "2,615,414",
+      "Market Value": "$54,269,840.50",
+      "Weighting": "1.00%"
+    },
+    {
+      "Security Name": "DOMINION ENERGY INC Variable rate, due 05/15/2055",
+      "Identifier": "",
+      "CUSIP": "25746UDV8",
+      "Shares / Quantity": "55,306,000",
+      "Market Value": "$53,319,596.53",
+      "Weighting": "0.99%"
+    },
+    {
+      "Security Name": "BNP PARIBAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "05565A5R0",
+      "Shares / Quantity": "51,350,000",
+      "Market Value": "$52,507,891.15",
+      "Weighting": "0.97%"
+    },
+    {
+      "Security Name": "BANK OF MONTREAL Variable rate, due 05/26/2084",
+      "Identifier": "",
+      "CUSIP": "06368LQ58",
+      "Shares / Quantity": "50,800,000",
+      "Market Value": "$51,744,473.60",
+      "Weighting": "0.96%"
+    },
+    {
+      "Security Name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2057",
+      "Identifier": "",
+      "CUSIP": "92343VJM7",
+      "Shares / Quantity": "54,601,000",
+      "Market Value": "$51,588,276.25",
+      "Weighting": "0.95%"
+    },
+    {
+      "Security Name": "ROYAL BANK OF CANADA Variable rate, due 08/24/2085",
+      "Identifier": "",
+      "CUSIP": "780082AV5",
+      "Shares / Quantity": "48,100,000",
+      "Market Value": "$47,118,456.98",
+      "Weighting": "0.87%"
+    },
+    {
+      "Security Name": "F&G Annuities & Life, Inc., 7.30%, Due 01/15/2065",
+      "Identifier": "FGSN",
+      "CUSIP": "30190A609",
+      "Shares / Quantity": "2,771,834",
+      "Market Value": "$45,180,894.20",
+      "Weighting": "0.84%"
+    },
+    {
+      "Security Name": "HSBC HOLDINGS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "404280EJ4",
+      "Shares / Quantity": "45,650,000",
+      "Market Value": "$45,034,697.35",
+      "Weighting": "0.83%"
+    },
+    {
+      "Security Name": "HUNTINGTON BANCSHARES Variable rate",
+      "Identifier": "",
+      "CUSIP": "446150BG8",
+      "Shares / Quantity": "47,511,000",
+      "Market Value": "$44,635,467.99",
+      "Weighting": "0.83%"
+    },
+    {
+      "Security Name": "CANADIAN IMPERIAL BANK Variable rate, due 10/28/2085",
+      "Identifier": "",
+      "CUSIP": "13607P7Y4",
+      "Shares / Quantity": "44,100,000",
+      "Market Value": "$43,545,684.61",
+      "Weighting": "0.81%"
+    },
+    {
+      "Security Name": "AMERICAN ELECTRIC POWER 6.95%, due 12/15/2054",
+      "Identifier": "",
+      "CUSIP": "025537BA8",
+      "Shares / Quantity": "43,454,000",
+      "Market Value": "$43,042,747.00",
+      "Weighting": "0.80%"
+    },
+    {
+      "Security Name": "BELL CANADA Variable rate, due 09/15/2055",
+      "Identifier": "",
+      "CUSIP": "0778FPAQ2",
+      "Shares / Quantity": "44,829,000",
+      "Market Value": "$42,545,814.20",
+      "Weighting": "0.79%"
+    },
+    {
+      "Security Name": "Athene Holding Ltd., 7.250% Variable Rate, Due 03/30/2064",
+      "Identifier": "ATHS",
+      "CUSIP": "04686J838",
+      "Shares / Quantity": "1,988,570",
+      "Market Value": "$42,018,484.10",
+      "Weighting": "0.78%"
+    },
+    {
+      "Security Name": "T-Mobile USA Inc., 5.50%, Due 06/01/2070",
+      "Identifier": "TMUSI",
+      "CUSIP": "87264A303",
+      "Shares / Quantity": "2,350,893",
+      "Market Value": "$41,798,877.54",
+      "Weighting": "0.77%"
+    },
+    {
+      "Security Name": "Athene Holding Ltd., Series A, 6.35% Variable Rate",
+      "Identifier": "ATH.A",
+      "CUSIP": "04686J861",
+      "Shares / Quantity": "2,031,122",
+      "Market Value": "$41,211,465.38",
+      "Weighting": "0.76%"
+    },
+    {
+      "Security Name": "WELLS FARGO & COMPANY Variable rate",
+      "Identifier": "",
+      "CUSIP": "95002YAE3",
+      "Shares / Quantity": "42,815,000",
+      "Market Value": "$41,087,424.60",
+      "Weighting": "0.76%"
+    },
+    {
+      "Security Name": "HSBC HOLDINGS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "404280FA2",
+      "Shares / Quantity": "40,680,000",
+      "Market Value": "$40,607,654.69",
+      "Weighting": "0.75%"
+    },
+    {
+      "Security Name": "CREDIT AGRICOLE SA Variable rate",
+      "Identifier": "",
+      "CUSIP": "225313AR6",
+      "Shares / Quantity": "42,578,000",
+      "Market Value": "$39,801,675.96",
+      "Weighting": "0.74%"
+    },
+    {
+      "Security Name": "ING GROEP NV Variable rate",
+      "Identifier": "",
+      "CUSIP": "N4578ELV8",
+      "Shares / Quantity": "38,873,000",
+      "Market Value": "$40,209,573.86",
+      "Weighting": "0.74%"
+    },
+    {
+      "Security Name": "NATWEST GROUP PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "639057AQ1",
+      "Shares / Quantity": "38,105,000",
+      "Market Value": "$40,046,268.00",
+      "Weighting": "0.74%"
+    },
+    {
+      "Security Name": "GLOBAL ATLANTIC FIN CO Variable rate, due 03/01/2056",
+      "Identifier": "",
+      "CUSIP": "37959GAH0",
+      "Shares / Quantity": "41,076,000",
+      "Market Value": "$38,677,642.19",
+      "Weighting": "0.72%"
+    },
+    {
+      "Security Name": "LLOYDS BANKING GROUP PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "53944YAV5",
+      "Shares / Quantity": "37,000,000",
+      "Market Value": "$38,183,371.01",
+      "Weighting": "0.71%"
+    },
+    {
+      "Security Name": "BANK OF NOVA SCOTIA Variable rate, due 04/27/2085",
+      "Identifier": "",
+      "CUSIP": "0641598X7",
+      "Shares / Quantity": "37,800,000",
+      "Market Value": "$37,776,484.62",
+      "Weighting": "0.70%"
+    },
+    {
+      "Security Name": "LAND O'LAKES INC 7%",
+      "Identifier": "",
+      "CUSIP": "514666AN6",
+      "Shares / Quantity": "44,888,000",
+      "Market Value": "$37,705,920.00",
+      "Weighting": "0.70%"
+    },
+    {
+      "Security Name": "BNP PARIBAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "05565AM34",
+      "Shares / Quantity": "36,770,000",
+      "Market Value": "$37,221,719.44",
+      "Weighting": "0.69%"
+    },
+    {
+      "Security Name": "F&G Annuities & Life, Inc., 7.950%, Due 12/15/2053",
+      "Identifier": "FGN",
+      "CUSIP": "30190A203",
+      "Shares / Quantity": "1,819,950",
+      "Market Value": "$37,418,172.00",
+      "Weighting": "0.69%"
+    },
+    {
+      "Security Name": "COMMERZBANK AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "D1706CKE3",
+      "Shares / Quantity": "36,800,000",
+      "Market Value": "$37,009,002.27",
+      "Weighting": "0.68%"
+    },
+    {
+      "Security Name": "US BANCORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "902973BF2",
+      "Shares / Quantity": "36,400,000",
+      "Market Value": "$36,764,364.00",
+      "Weighting": "0.68%"
+    },
+    {
+      "Security Name": "GLOBAL ATLANTIC FIN CO Variable rate, due 10/15/2054",
+      "Identifier": "",
+      "CUSIP": "37959GAG2",
+      "Shares / Quantity": "36,675,000",
+      "Market Value": "$35,545,505.34",
+      "Weighting": "0.66%"
+    },
+    {
+      "Security Name": "CITIGROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "17327CBC6",
+      "Shares / Quantity": "35,958,000",
+      "Market Value": "$35,029,672.32",
+      "Weighting": "0.65%"
+    },
+    {
+      "Security Name": "ROGERS COMMUNICATIONS INC Variable rate, due 01/31/2057",
+      "Identifier": "",
+      "CUSIP": "775109DU2",
+      "Shares / Quantity": "36,007,000",
+      "Market Value": "$34,938,247.08",
+      "Weighting": "0.65%"
+    },
+    {
+      "Security Name": "THE AES CORP Variable rate, due 07/15/2055",
+      "Identifier": "",
+      "CUSIP": "00130HCL7",
+      "Shares / Quantity": "36,425,000",
+      "Market Value": "$34,924,898.29",
+      "Weighting": "0.65%"
+    },
+    {
+      "Security Name": "DOMINION ENERGY INC Variable rate, due 02/15/2056",
+      "Identifier": "",
+      "CUSIP": "25746UEA3",
+      "Shares / Quantity": "37,235,000",
+      "Market Value": "$34,670,752.15",
+      "Weighting": "0.64%"
+    },
+    {
+      "Security Name": "MEIJI YASUDA LIFE INSURANCE Variable rate, due 06/11/2055",
+      "Identifier": "",
+      "CUSIP": "585270AE1",
+      "Shares / Quantity": "35,800,000",
+      "Market Value": "$34,418,950.56",
+      "Weighting": "0.64%"
+    },
+    {
+      "Security Name": "SOCIETE GENERALE Variable rate",
+      "Identifier": "",
+      "CUSIP": "83370RAC2",
+      "Shares / Quantity": "33,820,000",
+      "Market Value": "$34,486,152.54",
+      "Weighting": "0.64%"
+    },
+    {
+      "Security Name": "BANCO SANTANDER SA Variable rate",
+      "Identifier": "",
+      "CUSIP": "05964HBH7",
+      "Shares / Quantity": "33,100,000",
+      "Market Value": "$34,296,333.30",
+      "Weighting": "0.63%"
+    },
+    {
+      "Security Name": "MITSUBISHI UFJ FIN GRP Variable rate",
+      "Identifier": "",
+      "CUSIP": "606822DP6",
+      "Shares / Quantity": "35,580,000",
+      "Market Value": "$34,048,914.32",
+      "Weighting": "0.63%"
+    },
+    {
+      "Security Name": "SOCIETE GENERALE Variable rate",
+      "Identifier": "",
+      "CUSIP": "83371GAA9",
+      "Shares / Quantity": "32,870,000",
+      "Market Value": "$34,164,979.39",
+      "Weighting": "0.63%"
+    },
+    {
+      "Security Name": "BBVA MEX BANCA GRUPO TX Variable rate, due 06/29/2038",
+      "Identifier": "",
+      "CUSIP": "07336UAA1",
+      "Shares / Quantity": "32,600,000",
+      "Market Value": "$33,663,412.00",
+      "Weighting": "0.62%"
+    },
+    {
+      "Security Name": "ENBRIDGE INC Variable rate, due 01/15/2084",
+      "Identifier": "",
+      "CUSIP": "29250NBT1",
+      "Shares / Quantity": "30,188,000",
+      "Market Value": "$32,491,736.84",
+      "Weighting": "0.60%"
+    },
+    {
+      "Security Name": "ROYAL BANK OF CANADA Variable rate, due 11/24/2085",
+      "Identifier": "",
+      "CUSIP": "780082AY9",
+      "Shares / Quantity": "35,640,000",
+      "Market Value": "$32,655,449.38",
+      "Weighting": "0.60%"
+    },
+    {
+      "Security Name": "LAND O'LAKES INC 8%",
+      "Identifier": "",
+      "CUSIP": "514666AK2",
+      "Shares / Quantity": "31,520,000",
+      "Market Value": "$31,126,000.00",
+      "Weighting": "0.58%"
+    },
+    {
+      "Security Name": "LANCASHIRE HOLDINGS LTD Variable rate, due 09/18/2041",
+      "Identifier": "",
+      "CUSIP": "G5361WAB0",
+      "Shares / Quantity": "32,050,000",
+      "Market Value": "$30,643,242.49",
+      "Weighting": "0.57%"
+    },
+    {
+      "Security Name": "NOMURA HOLDINGS INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "65535HCC1",
+      "Shares / Quantity": "31,200,000",
+      "Market Value": "$30,780,768.72",
+      "Weighting": "0.57%"
+    },
+    {
+      "Security Name": "SOCIETE GENERALE Variable rate",
+      "Identifier": "",
+      "CUSIP": "83367TBW8",
+      "Shares / Quantity": "32,000,000",
+      "Market Value": "$30,667,384.64",
+      "Weighting": "0.57%"
+    },
+    {
+      "Security Name": "BANK OF MONTREAL Variable rate, due 11/26/2084",
+      "Identifier": "",
+      "CUSIP": "06368L5Q5",
+      "Shares / Quantity": "30,189,000",
+      "Market Value": "$29,874,630.47",
+      "Weighting": "0.55%"
+    },
+    {
+      "Security Name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2059",
+      "Identifier": "",
+      "CUSIP": "92343VJL9",
+      "Shares / Quantity": "31,030,000",
+      "Market Value": "$29,738,335.91",
+      "Weighting": "0.55%"
+    },
+    {
+      "Security Name": "CREDIT SUISSE GROUP AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "225401AR9",
+      "Shares / Quantity": "81,425,000",
+      "Market Value": "$29,418,852.50",
+      "Weighting": "0.54%"
+    },
+    {
+      "Security Name": "ENBRIDGE INC Variable rate, due 01/15/2083",
+      "Identifier": "",
+      "CUSIP": "29250NBP9",
+      "Shares / Quantity": "28,420,000",
+      "Market Value": "$29,392,958.70",
+      "Weighting": "0.54%"
+    },
+    {
+      "Security Name": "GOLDMAN SACHS GROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "38141GB52",
+      "Shares / Quantity": "30,900,000",
+      "Market Value": "$28,497,316.73",
+      "Weighting": "0.53%"
+    },
+    {
+      "Security Name": "MIZUHO FINANCIAL GROUP Variable rate",
+      "Identifier": "",
+      "CUSIP": "60687YEA3",
+      "Shares / Quantity": "29,570,000",
+      "Market Value": "$28,601,887.08",
+      "Weighting": "0.53%"
+    },
+    {
+      "Security Name": "BNP PARIBAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "05602XDJ4",
+      "Shares / Quantity": "28,020,000",
+      "Market Value": "$28,278,932.82",
+      "Weighting": "0.52%"
+    },
+    {
+      "Security Name": "CAPITAL FARM CREDIT ACA Variable rate",
+      "Identifier": "",
+      "CUSIP": "14019TAA4",
+      "Shares / Quantity": "28,250,000",
+      "Market Value": "$28,195,618.75",
+      "Weighting": "0.52%"
+    },
+    {
+      "Security Name": "BARCLAYS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "06738ECN3",
+      "Shares / Quantity": "25,750,000",
+      "Market Value": "$27,594,292.25",
+      "Weighting": "0.51%"
+    },
+    {
+      "Security Name": "CREDIT SUISSE GROUP AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "225401AJ7",
+      "Shares / Quantity": "76,900,000",
+      "Market Value": "$27,783,970.00",
+      "Weighting": "0.51%"
+    },
+    {
+      "Security Name": "FIRST CITIZENS BANCSHARES Series D, Variable rate",
+      "Identifier": "",
+      "CUSIP": "31959XAG8",
+      "Shares / Quantity": "29,147,000",
+      "Market Value": "$27,519,603.49",
+      "Weighting": "0.51%"
+    },
+    {
+      "Security Name": "SUMISHO AIR LEASE CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "00912XBQ6",
+      "Shares / Quantity": "30,907,000",
+      "Market Value": "$27,540,275.78",
+      "Weighting": "0.51%"
+    },
+    {
+      "Security Name": "STATE STREET CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "857477CM3",
+      "Shares / Quantity": "27,247,000",
+      "Market Value": "$27,118,168.01",
+      "Weighting": "0.50%"
+    },
+    {
+      "Security Name": "TPG Operating Group II, L.P., 6.950%, Due 03/15/2064",
+      "Identifier": "TPGXL",
+      "CUSIP": "872652102",
+      "Shares / Quantity": "1,348,260",
+      "Market Value": "$26,884,304.40",
+      "Weighting": "0.50%"
+    },
+    {
+      "Security Name": "BANCO BILBAO VIZCAYA ARGENTARIA Variable rate",
+      "Identifier": "",
+      "CUSIP": "05946KAM3",
+      "Shares / Quantity": "25,200,000",
+      "Market Value": "$26,504,578.80",
+      "Weighting": "0.49%"
+    },
+    {
+      "Security Name": "CNP ASSURANCES SACA Variable rate",
+      "Identifier": "",
+      "CUSIP": "F1876NBV3",
+      "Shares / Quantity": "29,400,000",
+      "Market Value": "$26,449,335.74",
+      "Weighting": "0.49%"
+    },
+    {
+      "Security Name": "KUVARE US HOLDINGS INC Variable rate, due 05/01/2051",
+      "Identifier": "",
+      "CUSIP": "50149XAA2",
+      "Shares / Quantity": "26,429,000",
+      "Market Value": "$26,404,949.61",
+      "Weighting": "0.49%"
+    },
+    {
+      "Security Name": "Affiliated Managers Group, Inc., 6.75%, Due 03/30/2064",
+      "Identifier": "MGRE",
+      "CUSIP": "008252827",
+      "Shares / Quantity": "1,298,396",
+      "Market Value": "$25,954,936.04",
+      "Weighting": "0.48%"
+    },
+    {
+      "Security Name": "NEXTERA ENERGY CAPITAL Variable rate, due 06/15/2054",
+      "Identifier": "",
+      "CUSIP": "65339KDB3",
+      "Shares / Quantity": "26,006,000",
+      "Market Value": "$25,576,568.12",
+      "Weighting": "0.47%"
+    },
+    {
+      "Security Name": "BANCO MERCANTIL DEL NORTE Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971PAE8",
+      "Shares / Quantity": "25,000,000",
+      "Market Value": "$24,658,790.00",
+      "Weighting": "0.46%"
+    },
+    {
+      "Security Name": "DEUTSCHE BANK AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "D18190PH1",
+      "Shares / Quantity": "24,800,000",
+      "Market Value": "$25,000,610.43",
+      "Weighting": "0.46%"
+    },
+    {
+      "Security Name": "ALLIANZ SE Variable rate",
+      "Identifier": "",
+      "CUSIP": "018820AE0",
+      "Shares / Quantity": "25,000,000",
+      "Market Value": "$24,057,222.50",
+      "Weighting": "0.45%"
+    },
+    {
+      "Security Name": "CITIGROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "17327CAV5",
+      "Shares / Quantity": "24,700,000",
+      "Market Value": "$24,166,645.49",
+      "Weighting": "0.45%"
+    },
+    {
+      "Security Name": "TELUS CORP Variable rate, due 10/15/2055",
+      "Identifier": "",
+      "CUSIP": "87971MCM3",
+      "Shares / Quantity": "26,177,000",
+      "Market Value": "$24,304,077.54",
+      "Weighting": "0.45%"
+    },
+    {
+      "Security Name": "BANCO MERCANTIL DEL NORTE Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971PAC2",
+      "Shares / Quantity": "23,630,000",
+      "Market Value": "$23,608,969.78",
+      "Weighting": "0.44%"
+    },
+    {
+      "Security Name": "American National Group Inc., Series D, 7.375%",
+      "Identifier": "ANG.D",
+      "CUSIP": "025676859",
+      "Shares / Quantity": "1,171,395",
+      "Market Value": "$23,228,762.85",
+      "Weighting": "0.43%"
+    },
+    {
+      "Security Name": "CHARLES SCHWAB CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "808513CM5",
+      "Shares / Quantity": "24,600,000",
+      "Market Value": "$23,380,723.14",
+      "Weighting": "0.43%"
+    },
+    {
+      "Security Name": "BANCO BILBAO VIZCAYA ARGENTARIA Variable rate",
+      "Identifier": "",
+      "CUSIP": "05946KAS0",
+      "Shares / Quantity": "22,600,000",
+      "Market Value": "$22,560,574.30",
+      "Weighting": "0.42%"
+    },
+    {
+      "Security Name": "BANCO MERCANTIL DEL NORTE Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971PAG3",
+      "Shares / Quantity": "23,460,000",
+      "Market Value": "$22,462,950.00",
+      "Weighting": "0.42%"
+    },
+    {
+      "Security Name": "BANCO SANTANDER SA Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971KAP4",
+      "Shares / Quantity": "21,600,000",
+      "Market Value": "$22,905,784.80",
+      "Weighting": "0.42%"
+    },
+    {
+      "Security Name": "EMERA US FINANCE LLC Variable rate, due 10/01/2056",
+      "Identifier": "",
+      "CUSIP": "29103HAA5",
+      "Shares / Quantity": "23,476,000",
+      "Market Value": "$22,861,714.07",
+      "Weighting": "0.42%"
+    },
+    {
+      "Security Name": "Equitable Holdings, Inc., Series A, 5.250%",
+      "Identifier": "EQH.A",
+      "CUSIP": "29452E200",
+      "Shares / Quantity": "1,336,113",
+      "Market Value": "$22,353,170.49",
+      "Weighting": "0.41%"
+    },
+    {
+      "Security Name": "ING GROEP NV Variable rate",
+      "Identifier": "",
+      "CUSIP": "N4578EMC9",
+      "Shares / Quantity": "22,200,000",
+      "Market Value": "$21,975,641.92",
+      "Weighting": "0.41%"
+    },
+    {
+      "Security Name": "AMER AGCREDIT ACA Variable rate",
+      "Identifier": "",
+      "CUSIP": "02369GAA3",
+      "Shares / Quantity": "21,416,667",
+      "Market Value": "$21,428,338.80",
+      "Weighting": "0.40%"
+    },
+    {
+      "Security Name": "Carlyle Finance LLC, 4.625%, Due 05/15/2061",
+      "Identifier": "CGABL",
+      "CUSIP": "14314C105",
+      "Shares / Quantity": "1,474,909",
+      "Market Value": "$21,459,925.95",
+      "Weighting": "0.40%"
+    },
+    {
+      "Security Name": "EVERSOURCE ENERGY Variable rate, due 08/15/2056",
+      "Identifier": "",
+      "CUSIP": "30040WBD9",
+      "Shares / Quantity": "21,870,000",
+      "Market Value": "$20,831,109.39",
+      "Weighting": "0.39%"
+    },
+    {
+      "Security Name": "Bank of America Corporation, Series KK, 5.375%",
+      "Identifier": "BAC.M",
+      "CUSIP": "06053U601",
+      "Shares / Quantity": "1,109,747",
+      "Market Value": "$20,474,832.15",
+      "Weighting": "0.38%"
+    },
+    {
+      "Security Name": "BANK OF NOVA SCOTIA Variable rate, due 10/27/2085",
+      "Identifier": "",
+      "CUSIP": "06419GEE2",
+      "Shares / Quantity": "21,720,000",
+      "Market Value": "$20,332,791.38",
+      "Weighting": "0.38%"
+    },
+    {
+      "Security Name": "BNP PARIBAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "05602XQU5",
+      "Shares / Quantity": "21,700,000",
+      "Market Value": "$20,457,631.60",
+      "Weighting": "0.38%"
+    },
+    {
+      "Security Name": "CITIGROUP INC Series DD, Variable rate",
+      "Identifier": "",
+      "CUSIP": "172967PM7",
+      "Shares / Quantity": "20,832,000",
+      "Market Value": "$20,455,303.28",
+      "Weighting": "0.38%"
+    },
+    {
+      "Security Name": "JPMORGAN CHASE & CO Variable rate",
+      "Identifier": "",
+      "CUSIP": "48128BAR2",
+      "Shares / Quantity": "21,650,000",
+      "Market Value": "$20,688,482.58",
+      "Weighting": "0.38%"
+    },
+    {
+      "Security Name": "LAND O LAKES CAP TRST I 7.45%, Cumulative Preferred, due 03/15/2028",
+      "Identifier": "",
+      "CUSIP": "514665AA6",
+      "Shares / Quantity": "20,360,000",
+      "Market Value": "$20,360,000.00",
+      "Weighting": "0.38%"
+    },
+    {
+      "Security Name": "CREDIT SUISSE GROUP AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "225401AL2",
+      "Shares / Quantity": "51,775,000",
+      "Market Value": "$18,706,307.50",
+      "Weighting": "0.35%"
+    },
+    {
+      "Security Name": "The Southern Company, 6.500%, Due 03/15/2085",
+      "Identifier": "SOJF",
+      "CUSIP": "842587867",
+      "Shares / Quantity": "861,329",
+      "Market Value": "$18,699,452.59",
+      "Weighting": "0.35%"
+    },
+    {
+      "Security Name": "AGNC Investment Corp., Series H, 8.75%",
+      "Identifier": "AGNCZ",
+      "CUSIP": "00123Q831",
+      "Shares / Quantity": "763,099",
+      "Market Value": "$18,581,460.65",
+      "Weighting": "0.34%"
+    },
+    {
+      "Security Name": "AMERICAN EXPRESS CO Variable rate",
+      "Identifier": "",
+      "CUSIP": "025816EV7",
+      "Shares / Quantity": "18,500,000",
+      "Market Value": "$18,178,660.55",
+      "Weighting": "0.34%"
+    },
+    {
+      "Security Name": "COMPEER FINANCIAL ACA Variable rate",
+      "Identifier": "",
+      "CUSIP": "20453QAC6",
+      "Shares / Quantity": "17,980,000",
+      "Market Value": "$18,352,815.30",
+      "Weighting": "0.34%"
+    },
+    {
+      "Security Name": "Oaktree Capital Group, LLC, Series B, 6.55%",
+      "Identifier": "OAK.B",
+      "CUSIP": "674001409",
+      "Shares / Quantity": "1,046,265",
+      "Market Value": "$18,560,741.10",
+      "Weighting": "0.34%"
+    },
+    {
+      "Security Name": "WEC ENERGY GROUP INC Variable rate, due 08/04/2057",
+      "Identifier": "",
+      "CUSIP": "92939UAW6",
+      "Shares / Quantity": "18,430,000",
+      "Market Value": "$18,430,097.68",
+      "Weighting": "0.34%"
+    },
+    {
+      "Security Name": "BANCO SANTANDER SA Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971KAY5",
+      "Shares / Quantity": "18,600,000",
+      "Market Value": "$17,824,022.88",
+      "Weighting": "0.33%"
+    },
+    {
+      "Security Name": "BARCLAYS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "06738EDC6",
+      "Shares / Quantity": "17,900,000",
+      "Market Value": "$17,660,204.98",
+      "Weighting": "0.33%"
+    },
+    {
+      "Security Name": "CMS Energy Corp., 5.875%, Due 10/15/2078",
+      "Identifier": "CMSC",
+      "CUSIP": "125896852",
+      "Shares / Quantity": "927,556",
+      "Market Value": "$17,823,916.09",
+      "Weighting": "0.33%"
+    },
+    {
+      "Security Name": "SPIRE INC Variable rate, due 06/01/2056",
+      "Identifier": "",
+      "CUSIP": "84857LAE1",
+      "Shares / Quantity": "18,560,000",
+      "Market Value": "$17,668,067.65",
+      "Weighting": "0.33%"
+    },
+    {
+      "Security Name": "TELUS CORP Variable rate, due 06/09/2056",
+      "Identifier": "",
+      "CUSIP": "87971MCR2",
+      "Shares / Quantity": "20,021,000",
+      "Market Value": "$17,908,700.42",
+      "Weighting": "0.33%"
+    },
+    {
+      "Security Name": "TRANSCANADA PIPELINE USA Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "893975AA0",
+      "Shares / Quantity": "18,200,000",
+      "Market Value": "$18,066,172.49",
+      "Weighting": "0.33%"
+    },
+    {
+      "Security Name": "AMERICAN NATIONAL GROUP Variable rate, due 12/01/2055",
+      "Identifier": "",
+      "CUSIP": "025676AR8",
+      "Shares / Quantity": "18,700,000",
+      "Market Value": "$17,492,808.41",
+      "Weighting": "0.32%"
+    },
+    {
+      "Security Name": "BANCO BILBAO VIZCAYA ARG Variable rate",
+      "Identifier": "",
+      "CUSIP": "05946KAW1",
+      "Shares / Quantity": "18,450,000",
+      "Market Value": "$17,512,728.93",
+      "Weighting": "0.32%"
+    },
+    {
+      "Security Name": "The Bank of New York Mellon Corporation, Series K, Variable Rate",
+      "Identifier": "BNY.K",
+      "CUSIP": "064058845",
+      "Shares / Quantity": "701,524",
+      "Market Value": "$17,145,246.56",
+      "Weighting": "0.32%"
+    },
+    {
+      "Security Name": "AT&T Inc., 5.350%, Due 11/01/2066",
+      "Identifier": "TBB",
+      "CUSIP": "00206R300",
+      "Shares / Quantity": "923,723",
+      "Market Value": "$16,580,827.85",
+      "Weighting": "0.31%"
+    },
+    {
+      "Security Name": "BANK OF MONTREAL Variable rate, due 11/26/2085",
+      "Identifier": "",
+      "CUSIP": "06368L8V1",
+      "Shares / Quantity": "17,168,000",
+      "Market Value": "$16,816,682.63",
+      "Weighting": "0.31%"
+    },
+    {
+      "Security Name": "SUMITOMO MITSUI FINL GRP Variable rate",
+      "Identifier": "",
+      "CUSIP": "86562MDK3",
+      "Shares / Quantity": "17,420,000",
+      "Market Value": "$16,954,892.97",
+      "Weighting": "0.31%"
+    },
+    {
+      "Security Name": "ROGERS COMMUNICATIONS INC Variable rate, due 04/15/2055",
+      "Identifier": "",
+      "CUSIP": "775109DH1",
+      "Shares / Quantity": "17,113,000",
+      "Market Value": "$16,335,355.17",
+      "Weighting": "0.30%"
+    },
+    {
+      "Security Name": "WEC ENERGY GROUP INC Variable rate, due 08/04/2057",
+      "Identifier": "",
+      "CUSIP": "92939UAV8",
+      "Shares / Quantity": "16,475,000",
+      "Market Value": "$16,431,868.45",
+      "Weighting": "0.30%"
+    },
+    {
+      "Security Name": "BANCO MERCANTIL DEL NORTE Variable rate",
+      "Identifier": "",
+      "CUSIP": "05962GAJ8",
+      "Shares / Quantity": "15,700,000",
+      "Market Value": "$15,640,978.99",
+      "Weighting": "0.29%"
+    },
+    {
+      "Security Name": "BANK OF NY MELLON CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "064058AZ3",
+      "Shares / Quantity": "15,333,000",
+      "Market Value": "$15,635,288.72",
+      "Weighting": "0.29%"
+    },
+    {
+      "Security Name": "EMERA US FINANCE LLC Variable rate, due 10/01/2056",
+      "Identifier": "",
+      "CUSIP": "29103HAB3",
+      "Shares / Quantity": "16,065,000",
+      "Market Value": "$15,583,443.60",
+      "Weighting": "0.29%"
+    },
+    {
+      "Security Name": "HSBC HOLDINGS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "404280FV6",
+      "Shares / Quantity": "15,300,000",
+      "Market Value": "$15,449,649.30",
+      "Weighting": "0.29%"
+    },
+    {
+      "Security Name": "NEXTERA ENERGY CAPITAL Variable rate, due 08/15/2055",
+      "Identifier": "",
+      "CUSIP": "65339KDF4",
+      "Shares / Quantity": "16,250,000",
+      "Market Value": "$15,648,628.13",
+      "Weighting": "0.29%"
+    },
+    {
+      "Security Name": "PNC FINANCIAL SERVICES Variable rate",
+      "Identifier": "",
+      "CUSIP": "693475BP9",
+      "Shares / Quantity": "15,961,000",
+      "Market Value": "$15,578,941.22",
+      "Weighting": "0.29%"
+    },
+    {
+      "Security Name": "Athene Holding Ltd., Series E, 7.750% Variable Rate",
+      "Identifier": "ATH.E",
+      "CUSIP": "04686J507",
+      "Shares / Quantity": "630,298",
+      "Market Value": "$15,259,514.58",
+      "Weighting": "0.28%"
+    },
+    {
+      "Security Name": "CMS ENERGY CORP Variable rate, due 07/01/2057",
+      "Identifier": "",
+      "CUSIP": "125896CB4",
+      "Shares / Quantity": "15,270,000",
+      "Market Value": "$15,189,406.47",
+      "Weighting": "0.28%"
+    },
+    {
+      "Security Name": "CMS Energy Corp., 5.875%, Due 03/01/2079",
+      "Identifier": "CMSD",
+      "CUSIP": "125896845",
+      "Shares / Quantity": "808,097",
+      "Market Value": "$15,361,923.97",
+      "Weighting": "0.28%"
+    },
+    {
+      "Security Name": "GOLDMAN SACHS GROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "38141GF66",
+      "Shares / Quantity": "16,000,000",
+      "Market Value": "$15,333,781.12",
+      "Weighting": "0.28%"
+    },
+    {
+      "Security Name": "WELLS FARGO & COMPANY Variable rate",
+      "Identifier": "",
+      "CUSIP": "95002YAC7",
+      "Shares / Quantity": "15,071,000",
+      "Market Value": "$15,075,638.40",
+      "Weighting": "0.28%"
+    },
+    {
+      "Security Name": "AGNC Investment Corp., Series F, 6.125% Variable Rate",
+      "Identifier": "AGNCP",
+      "CUSIP": "00123Q872",
+      "Shares / Quantity": "600,702",
+      "Market Value": "$14,849,353.44",
+      "Weighting": "0.27%"
+    },
+    {
+      "Security Name": "CANADIAN IMPERIAL BANK Variable rate, due 01/28/2085",
+      "Identifier": "",
+      "CUSIP": "13607PNF7",
+      "Shares / Quantity": "15,000,000",
+      "Market Value": "$14,768,767.50",
+      "Weighting": "0.27%"
+    },
+    {
+      "Security Name": "ENTERGY CORP Variable rate, due 12/15/2056",
+      "Identifier": "",
+      "CUSIP": "29364GAT0",
+      "Shares / Quantity": "15,105,000",
+      "Market Value": "$14,528,521.90",
+      "Weighting": "0.27%"
+    },
+    {
+      "Security Name": "EUSHI FINANCE INC Variable rate, due 04/01/2056",
+      "Identifier": "",
+      "CUSIP": "29882DAC7",
+      "Shares / Quantity": "15,204,000",
+      "Market Value": "$14,467,924.19",
+      "Weighting": "0.27%"
+    },
+    {
+      "Security Name": "BANCO MERCANTIL DEL NORTE Variable rate",
+      "Identifier": "",
+      "CUSIP": "05971PAB4",
+      "Shares / Quantity": "14,250,000",
+      "Market Value": "$13,978,038.75",
+      "Weighting": "0.26%"
+    },
+    {
+      "Security Name": "COMPEER FINANCIAL ACA Variable rate",
+      "Identifier": "",
+      "CUSIP": "20453QAA0",
+      "Shares / Quantity": "13,950,000",
+      "Market Value": "$13,929,842.25",
+      "Weighting": "0.26%"
+    },
+    {
+      "Security Name": "KKR Group Finance Co. IX LLC, 4.625%, Due 04/01/2061",
+      "Identifier": "KKRS",
+      "CUSIP": "48253M104",
+      "Shares / Quantity": "975,725",
+      "Market Value": "$14,099,226.25",
+      "Weighting": "0.26%"
+    },
+    {
+      "Security Name": "Sempra, 5.750%, Due 07/01/2079",
+      "Identifier": "SREA",
+      "CUSIP": "816851604",
+      "Shares / Quantity": "771,364",
+      "Market Value": "$13,730,279.20",
+      "Weighting": "0.25%"
+    },
+    {
+      "Security Name": "THE HARTFORD INSUR GRP INC Variable rate, due 02/12/2047",
+      "Identifier": "",
+      "CUSIP": "416515BC7",
+      "Shares / Quantity": "12,898,000",
+      "Market Value": "$12,839,043.50",
+      "Weighting": "0.24%"
+    },
+    {
+      "Security Name": "Wintrust Financial Corporation, Series F, 7.875% Variable Rate",
+      "Identifier": "WTFCN",
+      "CUSIP": "97650W702",
+      "Shares / Quantity": "500,559",
+      "Market Value": "$12,746,734.94",
+      "Weighting": "0.24%"
+    },
+    {
+      "Security Name": "Assurant, Inc., 5.250%, Due 01/15/2061",
+      "Identifier": "AIZN",
+      "CUSIP": "04621X306",
+      "Shares / Quantity": "781,216",
+      "Market Value": "$12,561,953.28",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "CNO Financial Group, Inc., 5.125%, Due 11/25/2060",
+      "Identifier": "CNO.A",
+      "CUSIP": "12621E301",
+      "Shares / Quantity": "805,557",
+      "Market Value": "$12,486,133.50",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "COBANK ACB Variable rate",
+      "Identifier": "",
+      "CUSIP": "19075QAF9",
+      "Shares / Quantity": "12,500,000",
+      "Market Value": "$12,492,451.25",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "DOMINION ENERGY INC Variable rate, due 06/01/2054",
+      "Identifier": "",
+      "CUSIP": "25746UDU0",
+      "Shares / Quantity": "12,433,000",
+      "Market Value": "$12,449,349.40",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "Ford Motor Company, 6.00%, Due 12/01/2059",
+      "Identifier": "F.C",
+      "CUSIP": "345370837",
+      "Shares / Quantity": "659,763",
+      "Market Value": "$12,241,902.67",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "JPMorgan Chase & Co., Series LL, 4.625%",
+      "Identifier": "JPM.L",
+      "CUSIP": "48128B549",
+      "Shares / Quantity": "762,197",
+      "Market Value": "$12,690,580.05",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "LAND O'LAKES INC 7.25%",
+      "Identifier": "",
+      "CUSIP": "514666AM8",
+      "Shares / Quantity": "14,010,000",
+      "Market Value": "$12,609,000.00",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "STATE STREET CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "857477CH4",
+      "Shares / Quantity": "12,536,000",
+      "Market Value": "$12,504,286.43",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "TransCanada Pipelines Limited, 6.25%, Due 11/01/2085",
+      "Identifier": "TCPA",
+      "CUSIP": "893526681",
+      "Shares / Quantity": "626,602",
+      "Market Value": "$12,481,911.84",
+      "Weighting": "0.23%"
+    },
+    {
+      "Security Name": "BANC CREDITO INVERSIONES Variable rate",
+      "Identifier": "",
+      "CUSIP": "05890MAC7",
+      "Shares / Quantity": "11,320,000",
+      "Market Value": "$11,637,356.20",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "Brookfield BRP Holdings (Canada) Inc., 4.625%",
+      "Identifier": "BEPH",
+      "CUSIP": "11259P109",
+      "Shares / Quantity": "883,048",
+      "Market Value": "$12,018,283.28",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "COBANK ACB Variable rate",
+      "Identifier": "",
+      "CUSIP": "19075QAH5",
+      "Shares / Quantity": "12,300,000",
+      "Market Value": "$11,988,720.95",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "NORDEA BANK ABP Variable rate",
+      "Identifier": "",
+      "CUSIP": "65558RAQ2",
+      "Shares / Quantity": "12,520,000",
+      "Market Value": "$12,065,585.35",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "Oaktree Capital Group, LLC, Series A, 6.625%",
+      "Identifier": "OAK.A",
+      "CUSIP": "674001300",
+      "Shares / Quantity": "667,263",
+      "Market Value": "$12,084,132.93",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "T-Mobile USA Inc., 6.25%, Due 09/01/2069",
+      "Identifier": "TMUSL",
+      "CUSIP": "87264A105",
+      "Shares / Quantity": "583,312",
+      "Market Value": "$12,016,227.20",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "TRANSCANADA PIPELINE USA Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "893975AC6",
+      "Shares / Quantity": "12,100,000",
+      "Market Value": "$12,008,461.20",
+      "Weighting": "0.22%"
+    },
+    {
+      "Security Name": "Annaly Capital Management, Inc., Series J, 8.875%",
+      "Identifier": "NLY.J",
+      "CUSIP": "035710821",
+      "Shares / Quantity": "444,193",
+      "Market Value": "$11,153,686.23",
+      "Weighting": "0.21%"
+    },
+    {
+      "Security Name": "ASSURED GUARANTY MUNICIPAL HOLDINGS INC Variable rate, due 12/15/2066",
+      "Identifier": "",
+      "CUSIP": "31769PAB6",
+      "Shares / Quantity": "12,699,000",
+      "Market Value": "$11,165,447.93",
+      "Weighting": "0.21%"
+    },
+    {
+      "Security Name": "BANK OF NY MELLON CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "064058AR1",
+      "Shares / Quantity": "11,900,000",
+      "Market Value": "$11,409,312.07",
+      "Weighting": "0.21%"
+    },
+    {
+      "Security Name": "BBVA MEX BANCA GRUPO TX Variable rate, due 09/13/2034",
+      "Identifier": "",
+      "CUSIP": "05533UAG3",
+      "Shares / Quantity": "11,600,000",
+      "Market Value": "$11,188,757.96",
+      "Weighting": "0.21%"
+    },
+    {
+      "Security Name": "RenaissanceRe Holdings Ltd., Series G, 4.200%",
+      "Identifier": "RNR.G",
+      "CUSIP": "G7498P127",
+      "Shares / Quantity": "843,983",
+      "Market Value": "$11,182,859.15",
+      "Weighting": "0.21%"
+    },
+    {
+      "Security Name": "Global Net Lease, Inc., Series A, 7.25%",
+      "Identifier": "GNL.A",
+      "CUSIP": "379378300",
+      "Shares / Quantity": "487,108",
+      "Market Value": "$10,959,930.00",
+      "Weighting": "0.20%"
+    },
+    {
+      "Security Name": "NextEra Energy Capital Holdings, Inc., Series Z, 6.500%, Due 04/15/2086",
+      "Identifier": "NEE.W",
+      "CUSIP": "65339K829",
+      "Shares / Quantity": "504,395",
+      "Market Value": "$10,667,954.25",
+      "Weighting": "0.20%"
+    },
+    {
+      "Security Name": "The Southern Company, Series 2020, 4.950%, Due 01/30/2080",
+      "Identifier": "SOJD",
+      "CUSIP": "842587800",
+      "Shares / Quantity": "633,372",
+      "Market Value": "$10,564,644.96",
+      "Weighting": "0.20%"
+    },
+    {
+      "Security Name": "EUSHI FINANCE INC Variable rate, due 12/15/2054",
+      "Identifier": "",
+      "CUSIP": "29882DAB9",
+      "Shares / Quantity": "9,900,000",
+      "Market Value": "$10,041,876.90",
+      "Weighting": "0.19%"
+    },
+    {
+      "Security Name": "BANK OF AMERICA CORP Variable rate",
+      "Identifier": "",
+      "CUSIP": "06055HAN3",
+      "Shares / Quantity": "9,400,000",
+      "Market Value": "$9,503,272.54",
+      "Weighting": "0.18%"
+    },
+    {
+      "Security Name": "Brookfield Infrastructure Finance ULC, 5.00%, Due 05/24/2081",
+      "Identifier": "BIPH",
+      "CUSIP": "11276B109",
+      "Shares / Quantity": "660,315",
+      "Market Value": "$9,508,536.00",
+      "Weighting": "0.18%"
+    },
+    {
+      "Security Name": "Brookfield Property Partners LP, Series A, 5.75%",
+      "Identifier": "BPYPN",
+      "CUSIP": "G16249164",
+      "Shares / Quantity": "765,003",
+      "Market Value": "$9,486,037.20",
+      "Weighting": "0.18%"
+    },
+    {
+      "Security Name": "CREDIT SUISSE GROUP AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "225401AX6",
+      "Shares / Quantity": "27,200,000",
+      "Market Value": "$9,827,360.00",
+      "Weighting": "0.18%"
+    },
+    {
+      "Security Name": "Ford Motor Company, 6.500%, Due 08/15/2062",
+      "Identifier": "F.D",
+      "CUSIP": "345370811",
+      "Shares / Quantity": "484,445",
+      "Market Value": "$9,495,122.00",
+      "Weighting": "0.18%"
+    },
+    {
+      "Security Name": "Voya Financial, Inc., Series B, 5.350%, Variable Rate",
+      "Identifier": "VOYA.B",
+      "CUSIP": "929089209",
+      "Shares / Quantity": "420,103",
+      "Market Value": "$9,662,369.00",
+      "Weighting": "0.18%"
+    },
+    {
+      "Security Name": "BANK OF NOVA SCOTIA Variable rate, due 01/27/2084",
+      "Identifier": "",
+      "CUSIP": "0641598V1",
+      "Shares / Quantity": "9,149,000",
+      "Market Value": "$9,372,949.22",
+      "Weighting": "0.17%"
+    },
+    {
+      "Security Name": "BNP PARIBAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "05602XJC3",
+      "Shares / Quantity": "9,300,000",
+      "Market Value": "$9,007,510.35",
+      "Weighting": "0.17%"
+    },
+    {
+      "Security Name": "Brookfield Infrastructure Partners LP, Series 13, 5.125%",
+      "Identifier": "BIPF.A",
+      "CUSIP": "G16252267",
+      "Shares / Quantity": "616,352",
+      "Market Value": "$8,980,248.64",
+      "Weighting": "0.17%"
+    },
+    {
+      "Security Name": "Morgan Stanley, Series Q, 6.625%",
+      "Identifier": "MS.Q",
+      "CUSIP": "61762V838",
+      "Shares / Quantity": "385,704",
+      "Market Value": "$9,002,639.93",
+      "Weighting": "0.17%"
+    },
+    {
+      "Security Name": "ALLIANZ SE Variable rate",
+      "Identifier": "",
+      "CUSIP": "018820AF7",
+      "Shares / Quantity": "9,200,000",
+      "Market Value": "$8,676,662.60",
+      "Weighting": "0.16%"
+    },
+    {
+      "Security Name": "AT&T Inc., Series C, 4.750%",
+      "Identifier": "T.C",
+      "CUSIP": "00206R706",
+      "Shares / Quantity": "567,203",
+      "Market Value": "$8,700,894.02",
+      "Weighting": "0.16%"
+    },
+    {
+      "Security Name": "Brookfield Renewable Partners LP, Series 17, 5.25%",
+      "Identifier": "BEPF.A",
+      "CUSIP": "G16258231",
+      "Shares / Quantity": "585,059",
+      "Market Value": "$8,885,525.04",
+      "Weighting": "0.16%"
+    },
+    {
+      "Security Name": "FORTEGRA FINANCIAL CORP Variable rate, due 10/15/2057",
+      "Identifier": "",
+      "CUSIP": "34954WAA2",
+      "Shares / Quantity": "8,700,000",
+      "Market Value": "$8,798,729.43",
+      "Weighting": "0.16%"
+    },
+    {
+      "Security Name": "REINSURANCE GRP OF AMER Variable rate, due 09/15/2056",
+      "Identifier": "",
+      "CUSIP": "759351AV1",
+      "Shares / Quantity": "9,300,000",
+      "Market Value": "$8,843,263.05",
+      "Weighting": "0.16%"
+    },
+    {
+      "Security Name": "EVERSOURCE ENERGY Variable rate, due 08/15/2056",
+      "Identifier": "",
+      "CUSIP": "30040WBC1",
+      "Shares / Quantity": "8,300,000",
+      "Market Value": "$8,014,567.98",
+      "Weighting": "0.15%"
+    },
+    {
+      "Security Name": "Morgan Stanley, Series K, 5.850%",
+      "Identifier": "MS.K",
+      "CUSIP": "61762V606",
+      "Shares / Quantity": "405,747",
+      "Market Value": "$8,366,503.14",
+      "Weighting": "0.15%"
+    },
+    {
+      "Security Name": "NEVADA POWER CO Variable rate, due 06/15/2057",
+      "Identifier": "",
+      "CUSIP": "641423CK2",
+      "Shares / Quantity": "8,500,000",
+      "Market Value": "$8,367,972.05",
+      "Weighting": "0.15%"
+    },
+    {
+      "Security Name": "US Dollar",
+      "Identifier": "$USD",
+      "CUSIP": "",
+      "Shares / Quantity": "8,161,068",
+      "Market Value": "$8,161,067.79",
+      "Weighting": "0.15%"
+    },
+    {
+      "Security Name": "Affiliated Managers Group, Inc., 4.200%, Due 09/30/2061",
+      "Identifier": "MGRD",
+      "CUSIP": "008252835",
+      "Shares / Quantity": "575,694",
+      "Market Value": "$7,662,487.14",
+      "Weighting": "0.14%"
+    },
+    {
+      "Security Name": "AGNC Investment Corp., Series D, 6.875% Variable Rate",
+      "Identifier": "AGNCM",
+      "CUSIP": "00123Q609",
+      "Shares / Quantity": "300,535",
+      "Market Value": "$7,318,027.25",
+      "Weighting": "0.14%"
+    },
+    {
+      "Security Name": "AXIS Capital Holdings Limited, Series E, 5.500%",
+      "Identifier": "AXS.E",
+      "CUSIP": "05461T305",
+      "Shares / Quantity": "446,345",
+      "Market Value": "$7,632,499.50",
+      "Weighting": "0.14%"
+    },
+    {
+      "Security Name": "CHS Inc., Series 3, 6.750%, Variable Rate",
+      "Identifier": "CHSCM",
+      "CUSIP": "12542R704",
+      "Shares / Quantity": "367,866",
+      "Market Value": "$7,419,857.22",
+      "Weighting": "0.14%"
+    },
+    {
+      "Security Name": "FARM CREDIT BK OF TEXAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "30767EAC3",
+      "Shares / Quantity": "7,650,000",
+      "Market Value": "$7,662,218.65",
+      "Weighting": "0.14%"
+    },
+    {
+      "Security Name": "FARM CREDIT BK OF TEXAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "30767EAF6",
+      "Shares / Quantity": "7,460,000",
+      "Market Value": "$7,409,424.93",
+      "Weighting": "0.14%"
+    },
+    {
+      "Security Name": "CITIGROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "172967PJ4",
+      "Shares / Quantity": "6,888,000",
+      "Market Value": "$6,837,623.23",
+      "Weighting": "0.13%"
+    },
+    {
+      "Security Name": "GOLDMAN SACHS GROUP INC Variable rate",
+      "Identifier": "",
+      "CUSIP": "38141GC28",
+      "Shares / Quantity": "7,094,000",
+      "Market Value": "$7,020,793.82",
+      "Weighting": "0.13%"
+    },
+    {
+      "Security Name": "NEXTERA ENERGY CAPITAL Variable rate, due 10/01/2056",
+      "Identifier": "",
+      "CUSIP": "65339KEG1",
+      "Shares / Quantity": "7,550,000",
+      "Market Value": "$6,981,345.32",
+      "Weighting": "0.13%"
+    },
+    {
+      "Security Name": "FARM CREDIT BK OF TEXAS Variable rate",
+      "Identifier": "",
+      "CUSIP": "30767EAE9",
+      "Shares / Quantity": "6,200,000",
+      "Market Value": "$6,272,614.40",
+      "Weighting": "0.12%"
+    },
+    {
+      "Security Name": "Ford Motor Company, 6.20%, Due 06/01/2059",
+      "Identifier": "F.B",
+      "CUSIP": "345370845",
+      "Shares / Quantity": "350,896",
+      "Market Value": "$6,547,719.36",
+      "Weighting": "0.12%"
+    },
+    {
+      "Security Name": "State Street Corporation, Series G, 5.350%, Variable Rate",
+      "Identifier": "STT.G",
+      "CUSIP": "857477855",
+      "Shares / Quantity": "346,097",
+      "Market Value": "$6,503,162.63",
+      "Weighting": "0.12%"
+    },
+    {
+      "Security Name": "DigitalBridge Group, Inc., Series H, 7.125%",
+      "Identifier": "DBRHP",
+      "CUSIP": "25401T504",
+      "Shares / Quantity": "485,618",
+      "Market Value": "$5,754,573.30",
+      "Weighting": "0.11%"
+    },
+    {
+      "Security Name": "Affiliated Managers Group, Inc., 5.875%, Due 03/30/2059",
+      "Identifier": "MGR",
+      "CUSIP": "008252850",
+      "Shares / Quantity": "310,069",
+      "Market Value": "$5,552,839.68",
+      "Weighting": "0.10%"
+    },
+    {
+      "Security Name": "BANC CREDITO INVERSIONES Variable rate",
+      "Identifier": "",
+      "CUSIP": "05890PAC0",
+      "Shares / Quantity": "5,000,000",
+      "Market Value": "$5,140,175.00",
+      "Weighting": "0.10%"
+    },
+    {
+      "Security Name": "NIPPON LIFE INSURANCE Variable rate, due 04/30/2055",
+      "Identifier": "",
+      "CUSIP": "654579AP6",
+      "Shares / Quantity": "5,499,000",
+      "Market Value": "$5,471,459.36",
+      "Weighting": "0.10%"
+    },
+    {
+      "Security Name": "Pinnacle Financial Partners, Inc., Series C, 6.75%",
+      "Identifier": "PNFP.C",
+      "CUSIP": "72348N505",
+      "Shares / Quantity": "271,099",
+      "Market Value": "$5,449,089.90",
+      "Weighting": "0.10%"
+    },
+    {
+      "Security Name": "Arch Capital Group Ltd., Series G, 4.550%",
+      "Identifier": "ACGLN",
+      "CUSIP": "03939A404",
+      "Shares / Quantity": "355,873",
+      "Market Value": "$5,106,777.55",
+      "Weighting": "0.09%"
+    },
+    {
+      "Security Name": "HSBC HOLDINGS PLC Variable rate",
+      "Identifier": "",
+      "CUSIP": "404280FJ3",
+      "Shares / Quantity": "4,400,000",
+      "Market Value": "$4,292,784.32",
+      "Weighting": "0.08%"
+    },
+    {
+      "Security Name": "Public Storage, Series L, 4.625%",
+      "Identifier": "PSA.L",
+      "CUSIP": "74460W552",
+      "Shares / Quantity": "267,640",
+      "Market Value": "$4,201,948.00",
+      "Weighting": "0.08%"
+    },
+    {
+      "Security Name": "SYSCO HOLD/SYSC CORP Variable rate, due 10/06/2056",
+      "Identifier": "",
+      "CUSIP": "87183XAJ2",
+      "Shares / Quantity": "4,370,000",
+      "Market Value": "$4,416,942.54",
+      "Weighting": "0.08%"
+    },
+    {
+      "Security Name": "SYSCO HOLD/SYSC CORP Variable rate, due 10/06/2056",
+      "Identifier": "",
+      "CUSIP": "87183XAK9",
+      "Shares / Quantity": "4,370,000",
+      "Market Value": "$4,373,548.83",
+      "Weighting": "0.08%"
+    },
+    {
+      "Security Name": "ATHENE HOLDING LTD Variable rate, due 06/28/2055",
+      "Identifier": "",
+      "CUSIP": "04686JAM3",
+      "Shares / Quantity": "4,326,000",
+      "Market Value": "$3,833,323.11",
+      "Weighting": "0.07%"
+    },
+    {
+      "Security Name": "The Phoenix Companies, Inc., 7.45%, Due 01/15/2032",
+      "Identifier": "PNX",
+      "CUSIP": "71902E208",
+      "Shares / Quantity": "226,438",
+      "Market Value": "$3,849,446.00",
+      "Weighting": "0.07%"
+    },
+    {
+      "Security Name": "JPMorgan Chase & Co., Series JJ, 4.550%",
+      "Identifier": "JPM.K",
+      "CUSIP": "48128B580",
+      "Shares / Quantity": "185,816",
+      "Market Value": "$3,056,673.20",
+      "Weighting": "0.06%"
+    },
+    {
+      "Security Name": "Wells Fargo & Company, Series Z, 4.75%",
+      "Identifier": "WFC.Z",
+      "CUSIP": "94988U151",
+      "Shares / Quantity": "209,075",
+      "Market Value": "$3,389,105.75",
+      "Weighting": "0.06%"
+    },
+    {
+      "Security Name": "Affiliated Managers Group, Inc., 4.750%, Due 09/30/2060",
+      "Identifier": "MGRB",
+      "CUSIP": "008252843",
+      "Shares / Quantity": "174,218",
+      "Market Value": "$2,605,430.19",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "Bank of America Corporation, Series LL, 5.000%",
+      "Identifier": "BAC.N",
+      "CUSIP": "06055H202",
+      "Shares / Quantity": "160,809",
+      "Market Value": "$2,767,522.89",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "CHS Inc., Series 2, 7.100%, Variable Rate",
+      "Identifier": "CHSCN",
+      "CUSIP": "12542R506",
+      "Shares / Quantity": "127,732",
+      "Market Value": "$2,729,632.84",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "JPMorgan Chase & Co., Series DD, 5.750%",
+      "Identifier": "JPM.D",
+      "CUSIP": "48128B655",
+      "Shares / Quantity": "141,602",
+      "Market Value": "$2,935,409.46",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "Morgan Stanley, Series P, 6.500%",
+      "Identifier": "MS.P",
+      "CUSIP": "61762V853",
+      "Shares / Quantity": "127,501",
+      "Market Value": "$2,904,472.78",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "Truist Financial Corporation, Series R, 4.750%",
+      "Identifier": "TFC.R",
+      "CUSIP": "89832Q695",
+      "Shares / Quantity": "160,349",
+      "Market Value": "$2,554,359.57",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "Wells Fargo & Company, Series AA, 4.700%",
+      "Identifier": "WFC.A",
+      "CUSIP": "94988U128",
+      "Shares / Quantity": "181,850",
+      "Market Value": "$2,907,781.50",
+      "Weighting": "0.05%"
+    },
+    {
+      "Security Name": "AGNC Investment Corp., Series E, 6.500% Variable Rate",
+      "Identifier": "AGNCO",
+      "CUSIP": "00123Q807",
+      "Shares / Quantity": "84,977",
+      "Market Value": "$2,146,519.02",
+      "Weighting": "0.04%"
+    },
+    {
+      "Security Name": "Bank of America Corporation, Series SS, 4.750%",
+      "Identifier": "BAC.S",
+      "CUSIP": "06055H871",
+      "Shares / Quantity": "144,829",
+      "Market Value": "$2,389,678.50",
+      "Weighting": "0.04%"
+    },
+    {
+      "Security Name": "Brookfield Property Partners LP, Series A2, 6.375%",
+      "Identifier": "BPYPO",
+      "CUSIP": "G16249156",
+      "Shares / Quantity": "179,402",
+      "Market Value": "$2,386,046.60",
+      "Weighting": "0.04%"
+    },
+    {
+      "Security Name": "JPMorgan Chase & Co., Series GG, 4.750%",
+      "Identifier": "JPM.J",
+      "CUSIP": "48128B622",
+      "Shares / Quantity": "112,714",
+      "Market Value": "$1,957,842.18",
+      "Weighting": "0.04%"
+    },
+    {
+      "Security Name": "The Allstate Corporation, Series H, 5.100%",
+      "Identifier": "ALL.H",
+      "CUSIP": "020002838",
+      "Shares / Quantity": "122,810",
+      "Market Value": "$2,154,087.40",
+      "Weighting": "0.04%"
+    },
+    {
+      "Security Name": "U.S. Bancorp, Series K, 5.500%",
+      "Identifier": "USB.P",
+      "CUSIP": "902973759",
+      "Shares / Quantity": "115,824",
+      "Market Value": "$2,213,396.64",
+      "Weighting": "0.04%"
+    },
+    {
+      "Security Name": "Arch Capital Group Ltd., Series F, 5.450%",
+      "Identifier": "ACGLO",
+      "CUSIP": "03939A107",
+      "Shares / Quantity": "81,099",
+      "Market Value": "$1,394,497.35",
+      "Weighting": "0.03%"
+    },
+    {
+      "Security Name": "Bank of America Corporation, Series NN, 4.375%",
+      "Identifier": "BAC.O",
+      "CUSIP": "06055H400",
+      "Shares / Quantity": "115,478",
+      "Market Value": "$1,754,110.82",
+      "Weighting": "0.03%"
+    },
+    {
+      "Security Name": "W.R. Berkley Corporation, 5.100%, Due 12/30/2059",
+      "Identifier": "WRB.F",
+      "CUSIP": "084423805",
+      "Shares / Quantity": "86,728",
+      "Market Value": "$1,489,119.76",
+      "Weighting": "0.03%"
+    },
+    {
+      "Security Name": "Bank of America Corporation, Series HH, 5.875%",
+      "Identifier": "BAC.K",
+      "CUSIP": "060505195",
+      "Shares / Quantity": "47,748",
+      "Market Value": "$977,401.56",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "Capital One Financial Corporation, Series I, 5.000%",
+      "Identifier": "COF.I",
+      "CUSIP": "14040H824",
+      "Shares / Quantity": "65,398",
+      "Market Value": "$1,056,831.68",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "Globe Life Inc., 4.250%, Due 06/15/2061",
+      "Identifier": "GL.D",
+      "CUSIP": "37959E300",
+      "Shares / Quantity": "87,348",
+      "Market Value": "$1,204,092.19",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "Huntington Bancshares Incorporated, Series J, 6.875% Variable Rate",
+      "Identifier": "HBANL",
+      "CUSIP": "446150773",
+      "Shares / Quantity": "52,298",
+      "Market Value": "$1,307,972.98",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "KKR & Co. Inc., Series T, 6.875%, Due 06/01/2065",
+      "Identifier": "KKRT",
+      "CUSIP": "48251W609",
+      "Shares / Quantity": "48,534",
+      "Market Value": "$976,989.42",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "MetLife, Inc., Series F, 4.750%",
+      "Identifier": "MET.F",
+      "CUSIP": "59156R850",
+      "Shares / Quantity": "58,080",
+      "Market Value": "$943,800.00",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "Morgan Stanley, Series F, 6.875%, Variable Rate",
+      "Identifier": "MS.F",
+      "CUSIP": "61763E207",
+      "Shares / Quantity": "38,553",
+      "Market Value": "$938,765.55",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "RenaissanceRe Holdings Ltd., Series F, 5.750%",
+      "Identifier": "RNR.F",
+      "CUSIP": "75968N309",
+      "Shares / Quantity": "67,998",
+      "Market Value": "$1,238,923.56",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "The Southern Company, 5.250%, Due 12/01/2077",
+      "Identifier": "SOJC",
+      "CUSIP": "842587404",
+      "Shares / Quantity": "50,423",
+      "Market Value": "$896,016.71",
+      "Weighting": "0.02%"
+    },
+    {
+      "Security Name": "Athene Holding Ltd., Series B, 5.625%",
+      "Identifier": "ATH.B",
+      "CUSIP": "04686J200",
+      "Shares / Quantity": "22,322",
+      "Market Value": "$339,294.40",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "Brookfield Infrastructure Partners LP, Series 14, 5.00%",
+      "Identifier": "BIPF.B",
+      "CUSIP": "G16252275",
+      "Shares / Quantity": "55,503",
+      "Market Value": "$789,807.69",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "CREDIT SUISSE GROUP AG Variable rate",
+      "Identifier": "",
+      "CUSIP": "225436AA2",
+      "Shares / Quantity": "1,200,000",
+      "Market Value": "$433,560.00",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "DTE Energy Company, 4.375%, Due 12/01/2081",
+      "Identifier": "DTG",
+      "CUSIP": "233331818",
+      "Shares / Quantity": "20,021",
+      "Market Value": "$290,905.13",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "Prudential Financial, Inc., 5.950%, Due 09/01/2062",
+      "Identifier": "PRH",
+      "CUSIP": "744320870",
+      "Shares / Quantity": "20,524",
+      "Market Value": "$417,663.40",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "Public Storage, Series K, 4.750%",
+      "Identifier": "PSA.K",
+      "CUSIP": "74460W578",
+      "Shares / Quantity": "38,266",
+      "Market Value": "$617,613.24",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "The Goldman Sachs Group, Inc., Series D, 4.000% Floating Rate",
+      "Identifier": "GS.D",
+      "CUSIP": "38144G804",
+      "Shares / Quantity": "40,406",
+      "Market Value": "$711,953.72",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "Wells Fargo & Company, Series Y, 5.625%",
+      "Identifier": "WFC.Y",
+      "CUSIP": "94988U656",
+      "Shares / Quantity": "40,010",
+      "Market Value": "$771,392.80",
+      "Weighting": "0.01%"
+    },
+    {
+      "Security Name": "Apollo Global Management, Inc., 7.625%, Variable Rate, Due 09/15/2053",
+      "Identifier": "APOS",
+      "CUSIP": "03769M205",
+      "Shares / Quantity": "6,221",
+      "Market Value": "$151,481.35",
+      "Weighting": "0.00%"
+    },
+    {
+      "Security Name": "Fifth Third Bancorp, 6.875%, Variable Rate",
+      "Identifier": "FITB.M",
+      "CUSIP": "316773837",
+      "Shares / Quantity": "7,128",
+      "Market Value": "$177,629.76",
+      "Weighting": "0.00%"
+    },
+    {
+      "Security Name": "Prudential Financial, Inc., 5.625%, Due 08/15/2058",
+      "Identifier": "PRS",
+      "CUSIP": "744320805",
+      "Shares / Quantity": "1,716",
+      "Market Value": "$32,912.88",
+      "Weighting": "0.00%"
+    }
+  ]
+}
