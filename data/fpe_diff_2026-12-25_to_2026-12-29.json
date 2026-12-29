@@ -1,0 +1,27 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": -9974594.0
+    },
+    {
+      "key": "92343VJL9",
+      "name": "VERIZON COMMUNICATIONS Variable rate, due 02/15/2059",
+      "cusip": "92343VJL9",
+      "identifier": "",
+      "shares_delta": -5000000.0
+    },
+    {
+      "key": "654579AP6",
+      "name": "NIPPON LIFE INSURANCE Variable rate, due 04/30/2055",
+      "cusip": "654579AP6",
+      "identifier": "",
+      "shares_delta": -1238000.0
+    }
+  ]
+}
