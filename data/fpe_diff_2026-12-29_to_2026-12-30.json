@@ -1,0 +1,41 @@
+{
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "key": "48128BAQ4",
+      "name": "JPMORGAN CHASE & CO Variable rate",
+      "cusip": "48128BAQ4",
+      "identifier": "",
+      "shares_delta": -6000000.0
+    },
+    {
+      "key": "0641598V1",
+      "name": "BANK OF NOVA SCOTIA Variable rate, due 01/27/2084",
+      "cusip": "0641598V1",
+      "identifier": "",
+      "shares_delta": -5000000.0
+    },
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 3997404.0
+    },
+    {
+      "key": "06055HAH6",
+      "name": "BANK OF AMERICA CORP Variable rate",
+      "cusip": "06055HAH6",
+      "identifier": "",
+      "shares_delta": -2000000.0
+    },
+    {
+      "key": "025537BA8",
+      "name": "AMERICAN ELECTRIC POWER 6.95%, due 12/15/2054",
+      "cusip": "025537BA8",
+      "identifier": "",
+      "shares_delta": -836000.0
+    }
+  ]
+}
