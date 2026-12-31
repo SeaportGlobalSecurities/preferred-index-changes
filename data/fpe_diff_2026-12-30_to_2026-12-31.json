@@ -1,0 +1,36 @@
+{
+  "added": [],
+  "removed": [
+    {
+      "Security Name": "NIPPON LIFE INSURANCE Variable rate, due 04/30/2055",
+      "Identifier": "",
+      "CUSIP": "654579AP6",
+      "Shares / Quantity": "4,261,000",
+      "Market Value": "$4,238,902.03",
+      "Weighting": "0.08%"
+    }
+  ],
+  "changed": [
+    {
+      "key": "$USD",
+      "name": "US Dollar",
+      "cusip": "",
+      "identifier": "$USD",
+      "shares_delta": 6809703.0
+    },
+    {
+      "key": "025537BA8",
+      "name": "AMERICAN ELECTRIC POWER 6.95%, due 12/15/2054",
+      "cusip": "025537BA8",
+      "identifier": "",
+      "shares_delta": -1950000.0
+    },
+    {
+      "key": "29359U109",
+      "name": "Enstar Group Limited, Series D, 7.000%, Variable Rate",
+      "cusip": "29359U109",
+      "identifier": "ESGRF",
+      "shares_delta": 5951.0
+    }
+  ]
+}
